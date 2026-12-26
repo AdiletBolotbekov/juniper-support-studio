@@ -1,0 +1,1 @@
+{"name":"juniper-support-studio","version":"1.0.0","private":true,"scripts":{"test":"node tests/browser-dom.cjs"},"devDependencies":{"jsdom":"31.3.0"}}

@@ -1,0 +1,13 @@
+{
+  "business": "Juniper Auto Care",
+  "description": "Fictional mobile auto care studio · demo only",
+  "articles": [
+    {"id":"svc-01","title":"Service packages","keywords":["package","service","detail","clean","wash","interior","exterior","premium"],"text":"Refresh includes a hand wash, wheels and interior vacuum. Restore includes Refresh plus upholstery shampoo and a spray sealant. Signature includes Restore plus paint decontamination and a one-step polish."},
+    {"id":"svc-02","title":"Example pricing","keywords":["price","pricing","quote","cost","charge","estimate","how much","sedan","suv","truck"],"text":"Example sedan prices: Refresh $85, Restore $160, Signature $285. SUV adds $25; truck adds $40. Pet hair removal adds $30. Final quotes depend on condition; no payment is collected."},
+    {"id":"ops-01","title":"Service area","keywords":["location","travel","where","area","mobile","come","coverage","driveway"],"text":"Juniper serves fictional neighborhoods Northpark, Cedar Heights and Lakeview. We work in a driveway or parking space with permission and adequate clearance."},
+    {"id":"ops-02","title":"Appointments","keywords":["book","appointment","schedule","availability","reschedule","cancel","time","hours","weekend"],"text":"Appointments are requested at least 24 hours ahead. Hours are Tuesday–Saturday, 9 AM–5 PM. A team member confirms availability before an appointment is final. Cancellations should be requested at least 24 hours ahead."},
+    {"id":"ops-03","title":"Preparation","keywords":["prepare","water","electricity","power","access","keys","rain","weather"],"text":"Clear personal belongings before arrival. The fictional mobile unit brings water and power. Heavy rain or unsafe conditions may require rescheduling."},
+    {"id":"pol-01","title":"Escalation and payment","keywords":["refund","payment","damage","complaint","insurance","billing","guarantee","dispute"],"text":"A person reviews complaints, damage reports, refund requests and billing issues. The demo cannot authorize refunds, make guarantees, process payments or confirm bookings."}
+  ],
+  "quote": {"packages":{"refresh":85,"restore":160,"signature":285},"vehicles":{"sedan":0,"suv":25,"truck":40},"addons":{"pet hair":30}}
+}
